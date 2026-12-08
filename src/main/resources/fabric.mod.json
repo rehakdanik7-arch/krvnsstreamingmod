@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "krvns_streaming_mod",
+  "version": "${version}",
+  "name": "Krvns Streaming Mod",
+  "description": "Auction timer, item picker and profit/loss tracker for streamers. Middle-click to open.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.streamvault.StreamVaultClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
